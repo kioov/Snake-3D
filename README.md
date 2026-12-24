@@ -22,6 +22,11 @@ In Snake 3D, you get to experience multiple things besides a boring apple like:
 * A protecting from collisions shield!
 * A slowdown for your snake!
 
+## **IMPORTANT: SYSTEM REQUIREMENTS**
+
+- Windows 11 (64-bit) required.
+- x64 architecture only.
+- Other operating systems are not supported.
 
 # INSTALLATION 
 * Download the latest release from the [Releases](https://github.com/kioov/Snake-3D/releases) page.
@@ -35,7 +40,7 @@ In Snake 3D, you get to experience multiple things besides a boring apple like:
 Security note: The Windows installer may trigger Microsoft Defender SmartScreen because the executable is not digitally signed. This does not automatically mean the file is malicious, but it is not a guarantee of safety either. Only use releases from this repository and review the available source code before running them.
 
 
-# SCREENSHOTS 
+# Screenshots 
 menu screen.
 <img width="1920" height="1080" alt="Снимок экрана (40)" src="https://github.com/user-attachments/assets/f2707d97-877c-48e3-90b8-14d88494d117" />
 
