@@ -21,8 +21,9 @@ In Snake 3D, you get to experience multiple things besides a boring apple like:
 * A protecting from collisions shield!
 * A slowdown for your snake!
 
-# **IMPORTANT: SYSTEM REQUIREMENTS**
+# **IMPORTANT**
 
+## SYSTEM REQUIREMENTS
 - Windows 11 (64-bit) required.
 - x64 architecture only.
 - Other operating systems are not supported.
