@@ -1,12 +1,11 @@
 # SNAKE 3D 🐍
 <img width="128" height="128" alt="snake_icon" src="https://github.com/user-attachments/assets/7eb39049-034c-421a-9491-c196eba0232a" />
 
-## A classic game reimagined into 3-dimension world!
+## A classic game reimagined into 3D world!
 
 This project I made, is apparently my first one i got to upload on Github! ❤︎
 I've been texting prompts to Claude since yesterday. So i hope you get to enjoy it and give me any feedback
 about what should I add/fix. I'll appreciate it.
-
 
 ## What this game is about? 
 
@@ -22,13 +21,13 @@ In Snake 3D, you get to experience multiple things besides a boring apple like:
 * A protecting from collisions shield!
 * A slowdown for your snake!
 
-## **IMPORTANT: SYSTEM REQUIREMENTS**
+# **IMPORTANT: SYSTEM REQUIREMENTS**
 
 - Windows 11 (64-bit) required.
 - x64 architecture only.
 - Other operating systems are not supported.
 
-# INSTALLATION 
+## INSTALLATION 
 * Download the latest release from the [Releases](https://github.com/kioov/Snake-3D/releases) page.
 
 * Download the installer.
@@ -38,6 +37,15 @@ In Snake 3D, you get to experience multiple things besides a boring apple like:
 * Launch Snake 3D and enjoy!
 
 Security note: The Windows installer may trigger Microsoft Defender SmartScreen because the executable is not digitally signed. This does not automatically mean the file is malicious, but it is not a guarantee of safety either. Only use releases from this repository and review the available source code before running them.
+
+## Buy me a coffee 
+
+It'll be awesome if someone would [Tip](https://dalink.to/ki_oov) me, this means a lot to me. ❤︎
+
+
+
+<img width="256" height="256" alt="dalink-qr-code" src="https://github.com/user-attachments/assets/3403a2de-be75-467b-b105-c6432a7b667c" />
+
 
 
 # Screenshots 
